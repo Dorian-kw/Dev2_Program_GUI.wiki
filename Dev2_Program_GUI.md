@@ -7,4 +7,4 @@ Il y a 2 zones de texte pour entrer les 2 chiffres que l'on utilisera pour nos c
 Une fois l'opération choisie, il y a un bouton pour réaliser ce calcul et le résultat s'affichera sur une autre zone de texte réservé aux résultats.
 
 # Code 
-[ici](https://github.com/Dorian-kw/Dev2_Program_GUI/blob/main/calculatrice.py)
+Le lien vers le code est : [ici](https://github.com/Dorian-kw/Dev2_Program_GUI/blob/main/calculatrice.py)
