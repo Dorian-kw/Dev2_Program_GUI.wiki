@@ -1,3 +1,15 @@
+Cette page wiki est faite pour valider les compétences basiques suivante : 
+
+* **PY1.2-OO** 
+
+* **PY1.3-clean-code**
+
+* **PY1.4-Script**
+
+* **PY1.7-GUI**
+
+* **PROJ.3-git**
+
 # Video Demo
 
 
