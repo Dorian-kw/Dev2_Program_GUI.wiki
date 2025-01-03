@@ -12,6 +12,7 @@ Cette page wiki est faite pour valider les compétences basiques suivante :
 
 # Video Demo
 
+[Lien vers la video démo](https://youtu.be/0zDbohtVYXA)
 
 # Explication + Mode d'emploie
 
